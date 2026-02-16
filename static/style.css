@@ -1,0 +1,124 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.container {
+    background: #ffffff;
+    width: 90%;
+    max-width: 800px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+h1 {
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+h2 {
+    margin-top: 25px;
+    margin-bottom: 10px;
+    font-weight: 500;
+    color: #444;
+}
+
+/* Upload Box */
+form {
+    text-align: center;
+    margin-top: 20px;
+}
+
+input[type="file"] {
+    border: 2px dashed #764ba2;
+    padding: 20px;
+    width: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+input[type="file"]:hover {
+    background-color: #f3f0ff;
+}
+
+/* Button */
+button {
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Textarea */
+textarea {
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    resize: none;
+    margin-top: 10px;
+    font-size: 14px;
+    background-color: #f9f9ff;
+}
+
+/* Suggestions List */
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+ul li {
+    background: #f3f0ff;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-left: 4px solid #764ba2;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* Back Link */
+a {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    color: #764ba2;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #333;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}

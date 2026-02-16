@@ -1,0 +1,23 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Analysis Result</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Extracted Text</h1>
+        <textarea rows="15">{{ text }}</textarea>
+
+        <h2>Engagement Suggestions</h2>
+        <ul>
+            {% for suggestion in suggestions %}
+                <li>{{ suggestion }}</li>
+            {% endfor %}
+        </ul>
+
+        <a href="/">Analyze Another File</a>
+    </div>
+</body>
+</html>
